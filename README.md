@@ -6,6 +6,7 @@
 * [Fonts](#fonts)
 * [Performance](#performance)
 * [Search Engine Optimization](#search-engine-optimization)
+* [Utils](#utils)
 * [Games](#games)
 
 ## Accessibility & Validation
@@ -103,6 +104,10 @@ A One-Stop SEO Bookmarklet to Quickly Review On-Site SEO
 - [YTM Keep-Alive](https://github.com/erysngl/ytm-keep-alive) - A pure DOM bookmarklet to prevent YouTube Music from pausing automatically.
 - [FicWrapped](https://ficwrapped.yansquared.com/) - Reads your Archive of Our Own (AO3) reading history in the browser and turns it into a year-in-review, without asking for your password.
 - [Copy Current Page Link](https://bithappens.github.io/copy-link-bookmarklet) - Bookmarklets for copying a link to the currently open page in various formats.
+
+## Utils
+### [QR-marklet](https://github.com/Turtle6665/QR-marklet)
+A local only QRcode generator.
 
 ## Games
 ### [Astroids](http://websiteasteroids.com/)
